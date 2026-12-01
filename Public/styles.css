@@ -1,0 +1,682 @@
+:root {
+  --uba-red: #D61B0C;
+  --uba-red-dark: #A81207;
+  --uba-burgundy: #1A0505;
+  --uba-burgundy-mid: #3D0806;
+  --surface-white: #FFFFFF;
+  --text-dark: #111827;
+  --text-label: #1F2937;
+  --text-muted: #6B7280;
+  --border-input: #D1D5DB;
+  --icon-gray: #9CA3AF;
+  --success-green: #16A34A;
+  --error-red: #DC2626;
+  --radius-lg: 22px;
+  --radius-md: 11px;
+  --shadow-card: 0 24px 60px rgba(26, 5, 5, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #1A0505 0%, #3A0706 48%, #160404 100%);
+  color: var(--text-dark);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  line-height: 1.5;
+}
+
+.registration-wrapper {
+  width: 100%;
+  max-width: 1340px;
+  background: var(--surface-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  min-height: 670px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* ---------- FIRST COLUMN: UBA BRAND PANEL + RIGHT-HAND IMAGE ---------- */
+.brand-column {
+  position: relative;
+  background: linear-gradient(155deg, var(--uba-red) 0%, #9E1106 48%, var(--uba-burgundy) 100%);
+  color: #FFFFFF;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.brand-column::before {
+  content: "";
+  position: absolute;
+  top: -90px;
+  right: -90px;
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  border: 36px solid rgba(255, 255, 255, 0.05);
+  pointer-events: none;
+}
+
+.brand-column::after {
+  content: "";
+  position: absolute;
+  bottom: -110px;
+  left: -70px;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.14) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.brand-top-bar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.uba-logo-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.uba-badge-mark {
+  background: #FFFFFF;
+  color: var(--uba-red);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.06em;
+  padding: 8px 14px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.uba-lion-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--uba-red);
+  display: inline-block;
+}
+
+.uba-brand-sub {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.gateway-pill {
+  background: rgba(26, 5, 5, 0.45);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  color: #FDE68A;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.brand-inner-split {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 22px;
+  align-items: stretch;
+  flex: 1;
+}
+
+.brand-info-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.brand-info-side h1 {
+  font-size: 1.72rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.brand-info-side h1 span {
+  color: #FDE68A;
+}
+
+.brand-description {
+  font-size: 0.91rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+
+.brand-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.highlight-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  padding: 11px 13px;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.highlight-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #FDE68A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.highlight-text strong {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.highlight-text span {
+  font-size: 0.77rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.brand-image-side {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 18px 36px rgba(15, 2, 2, 0.45);
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #2A0605;
+}
+
+.brand-image-side img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.brand-image-side:hover img {
+  transform: scale(1.04);
+}
+
+.brand-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(26, 5, 5, 0.28) 0%,
+    rgba(168, 18, 7, 0.25) 48%,
+    rgba(20, 4, 4, 0.92) 100%
+  );
+  pointer-events: none;
+}
+
+.image-top-badge {
+  position: relative;
+  z-index: 2;
+  align-self: flex-start;
+  margin: 14px;
+  background: rgba(20, 4, 4, 0.78);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 6px 11px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22C55E;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+}
+
+.image-bottom-caption {
+  position: relative;
+  z-index: 2;
+  padding: 16px;
+  color: #FFFFFF;
+}
+
+.image-bottom-caption .caption-tag {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #FDE68A;
+  font-weight: 700;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.image-bottom-caption h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.image-bottom-caption p {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.45;
+}
+
+.brand-footer-stats {
+  position: relative;
+  z-index: 2;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.stat-item strong {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+
+.stat-item span {
+  font-size: 0.74rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ---------- SECOND COLUMN: SCREENSHOT-EXACT FORM ---------- */
+.form-column {
+  background: var(--surface-white);
+  padding: 42px 46px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.form-header {
+  margin-bottom: 24px;
+}
+
+.form-kicker {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--uba-red);
+  background: #FEF2F2;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.form-header h2 {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #0F172A;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.form-header p {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.reg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-label);
+}
+
+.form-group label .req {
+  color: var(--uba-red);
+}
+
+.input-icon-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.field-icon-left {
+  position: absolute;
+  left: 14px;
+  color: var(--icon-gray);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.field-icon-right {
+  position: absolute;
+  right: 14px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.form-control {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  font-size: 0.88rem;
+  font-family: inherit;
+  color: var(--text-dark);
+  background: #FFFFFF;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-md);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+
+.form-control.has-left-icon {
+  padding-left: 40px;
+}
+
+.form-control.has-right-icon {
+  padding-right: 40px;
+}
+
+.form-control.has-right-chevron {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.form-control::placeholder {
+  color: #9CA3AF;
+}
+
+.form-control:focus {
+  border-color: var(--uba-red);
+  box-shadow: 0 0 0 3px rgba(214, 27, 12, 0.12);
+}
+
+/* Joined Phone Number Input (CM +237 | 670 000 000) */
+.phone-joined-group {
+  display: flex;
+  align-items: stretch;
+  height: 44px;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius-md);
+  background: #FFFFFF;
+  overflow: hidden;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.phone-joined-group:focus-within {
+  border-color: var(--uba-red);
+  box-shadow: 0 0 0 3px rgba(214, 27, 12, 0.12);
+}
+
+.country-select-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border-right: 1px solid var(--border-input);
+  background: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.country-select-wrap select {
+  appearance: none;
+  -webkit-appearance: none;
+  border: none;
+  background: transparent;
+  height: 100%;
+  padding: 0 30px 0 12px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  cursor: pointer;
+  outline: none;
+}
+
+.select-chevron {
+  position: absolute;
+  right: 10px;
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.phone-number-input {
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 0 13px;
+  font-family: inherit;
+  font-size: 0.88rem;
+  color: var(--text-dark);
+  background: transparent;
+}
+
+.phone-number-input::placeholder {
+  color: #9CA3AF;
+}
+
+/* Password Eye Toggle & Hint Line */
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  color: var(--icon-gray);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.password-toggle:hover {
+  color: var(--uba-red);
+}
+
+.pwd-hint-wrap {
+  margin-top: 2px;
+}
+
+.pwd-progress-track {
+  width: 100%;
+  height: 2px;
+  background: #E5E7EB;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.pwd-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--uba-red);
+  transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+.pwd-hint-text {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+/* Terms Checkbox */
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  accent-color: var(--uba-red);
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.checkbox-group label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.checkbox-group a {
+  color: var(--uba-red);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.checkbox-group a:hover {
+  text-decoration: underline;
+}
+
+/* Full-Width Red CTA Button */
+.btn-submit {
+  margin-top: 4px;
+  width: 100%;
+  height: 48px;
+  padding: 0 20px;
+  background: var(--uba-red);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(214, 27, 12, 0.28);
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background: var(--uba-red-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 26px rgba(214, 27, 12, 0.36);
+}
+
+.btn-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+#status {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--success-green);
+  text-align: center;
+}
+
+#status:empty {
+  display: none;
+}
+
+.footer-note {
+  text-align: center;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+@media (max-width: 1120px) {
+  .registration-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .brand-inner-split,
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-image-side {
+    min-height: 240px;
+  }
+
+  .form-column {
+    padding: 30px 22px;
+  }
+}

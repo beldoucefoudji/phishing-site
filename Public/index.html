@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UBA Bank — Website Access Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="registration-wrapper">
+
+    <!-- FIRST COLUMN: LEFT = UBA INFO | RIGHT = FRAMED IMAGE -->
+    <section class="brand-column" aria-label="About United Bank for Africa">
+      <div class="brand-top-bar">
+        <div class="uba-logo-group">
+          <div class="uba-badge-mark">
+            UBA <span class="uba-lion-dot"></span>
+          </div>
+          <span class="uba-brand-sub">United Bank for Africa</span>
+        </div>
+        
+      </div>
+
+      <div class="brand-inner-split">
+        <!-- Left Side of First Column: UBA Bank Info -->
+        <div class="brand-info-side">
+          <h1>Africa's <span>Global Bank</span> at Your Fingertips.</h1>
+          <p class="brand-description">
+            United Bank for Africa (UBA) connects over 45 million customers across 20 African countries and global financial hubs in New York, London, Paris, and Dubai. Register once to enter the official UBA portal.
+          </p>
+
+          <div class="brand-highlights">
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <div class="highlight-text">
+                <strong>Verified Visitor Access</strong>
+                <span>Explore account packages, FX rates, and business solutions securely.</span>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+              </div>
+              <div class="highlight-text">
+                <strong>Pan-African &amp; Global Reach</strong>
+                <span>Seamless cross-border transfers via Africash and UBA Mobile.</span>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              </div>
+              <div class="highlight-text">
+                <strong>24/7 Leo Virtual Banker</strong>
+                <span>Instant AI-assisted banking across WhatsApp, Web, and Mobile.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side of First Column: Framed Digital Banking Image -->
+        <aside class="brand-image-side" aria-label="UBA Digital Banking Showcase">
+          <img
+            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80"
+            alt="Customer using UBA digital banking services on a smartphone"
+            onerror="this.onerror=null;this.src='https://placehold.co/600x800/3D0806/FFFFFF?text=UBA+Digital+Banking';"
+          />
+          <div class="brand-image-overlay"></div>
+
+          <div class="image-top-badge">
+            <span class="pulse-dot"></span>
+            20 African Countries
+          </div>
+
+          <div class="image-bottom-caption">
+            <span class="caption-tag">Digital Experience</span>
+            <h3>Connected Banking</h3>
+            <p>Access personal, SME, and diaspora services from one unified UBA web portal.</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="brand-footer-stats">
+        <div class="stat-item">
+          <strong>45M+</strong>
+          <span>Global Customers</span>
+        </div>
+        <div class="stat-item">
+          <strong>24</strong>
+          <span>Countries Worldwide</span>
+        </div>
+        <div class="stat-item">
+          <strong>75+ Yrs</strong>
+          <span>Banking Heritage</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECOND COLUMN: EXACT MATCH TO SCREENSHOT -->
+    <section class="form-column" aria-label="Website Access Registration Form">
+      <div class="form-header">
+        
+        <h2>Register to View UBA Website</h2>
+        <p>Complete your visitor profile below to enter the UBA digital banking portal.</p>
+      </div>
+
+      <form class="reg-form" id="signupForm" novalidate>
+        <!-- Full Name -->
+        <div class="form-group">
+          <label for="fullName">Full Name <span class="req">*</span></label>
+          <div class="input-icon-box">
+            <span class="field-icon-left" aria-hidden="true">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="fullName"
+              class="form-control has-left-icon"
+              placeholder="e.g., Jean-Paul Mbarga"
+              autocomplete="name"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Two-Column Row: Email Address & Phone Number -->
+        <div class="form-row-2">
+          <!-- Email Address -->
+          <div class="form-group">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <div class="input-icon-box">
+              <span class="field-icon-left" aria-hidden="true">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </span>
+              <input
+                type="email"
+                id="email"
+                class="form-control has-left-icon"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+          </div>
+
+          <!-- Phone Number (Joined Country Code + Input) -->
+          <div class="form-group">
+            <label for="phone">Phone Number <span class="req">*</span></label>
+            <div class="phone-joined-group">
+              <div class="country-select-wrap">
+                <select id="countryCode" aria-label="Country Code">
+                  <option value="+237" data-country="Cameroon" selected>CM +237</option>
+                  <option value="+234" data-country="Nigeria">NG +234</option>
+                  <option value="+233" data-country="Ghana">GH +233</option>
+                  <option value="+225" data-country="Côte d'Ivoire">CI +225</option>
+                  <option value="+254" data-country="Kenya">KE +254</option>
+                  <option value="+44" data-country="United Kingdom">UK +44</option>
+                  <option value="+1" data-country="United States">US +1</option>
+                  <option value="+33" data-country="France">FR +33</option>
+                </select>
+                <span class="select-chevron" aria-hidden="true">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                    <path d="m6 9 6 6 6-6"/>
+                  </svg>
+                </span>
+              </div>
+              <input
+                type="tel"
+                id="phone"
+                class="phone-number-input"
+                placeholder="670 000 000"
+                autocomplete="tel"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Visitor / Customer Category -->
+        <div class="form-group">
+          <label for="category">Visitor / Customer Category <span class="req">*</span></label>
+          <div class="input-icon-box">
+            <span class="field-icon-left" aria-hidden="true">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </span>
+            <select id="category" class="form-control has-left-icon has-right-chevron" required>
+              <option value="" disabled selected>Select your banking interest...</option>
+              <option value="Personal Banking">Personal Banking &amp; Savings</option>
+             
+            </select>
+            <span class="field-icon-right" aria-hidden="true">
+              <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Two-Column Row: Create Password & Confirm Password -->
+        <div class="form-row-2">
+          <!-- Create Password -->
+          <div class="form-group">
+            <label for="password">Create Password <span class="req">*</span></label>
+            <div class="input-icon-box">
+              <span class="field-icon-left" aria-hidden="true">
+                <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+              </span>
+              <input
+                type="password"
+                id="password"
+                class="form-control has-left-icon has-right-icon"
+                placeholder="Min. 8 characters"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="password-toggle" data-target="password" aria-label="Show or hide password">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+            <div class="pwd-hint-wrap">
+              <div class="pwd-progress-track">
+                <div class="pwd-progress-fill" id="pwdProgressFill"></div>
+              </div>
+              <span class="pwd-hint-text" id="pwdHintText">Use 8+ chars with letters &amp; numbers.</span>
+            </div>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password <span class="req">*</span></label>
+            <div class="input-icon-box">
+              <input
+                type="password"
+                id="confirmPassword"
+                class="form-control has-right-icon"
+                placeholder="Re-enter password"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="password-toggle" data-target="confirmPassword" aria-label="Show or hide confirm password">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Terms Checkbox -->
+        <div class="checkbox-group">
+          <input type="checkbox" id="consent" required />
+          <label for="consent">
+            I agree to United Bank for Africa's <a href="#terms" onclick="return false;">Website Terms of Use</a> and <a href="#privacy" onclick="return false;">Privacy Policy</a> to access the online banking portal.
+          </label>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" id="submitBtn" class="btn-submit">
+          <span>Register &amp; Enter UBA Website</span>
+          <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </button>
+
+        <p id="status" role="status"></p>
+
+        <p class="footer-note">Instant access granted upon completing registration.</p>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
