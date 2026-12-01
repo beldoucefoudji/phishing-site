@@ -93,6 +93,9 @@ Category: ${clean(category)}
                         }));
                     }
 
+                    // Prints every new submission into Render Logs
+                    console.log("NEW SUBMISSION:\n" + record);
+
                     res.writeHead(200, {
                         "Content-Type": "application/json"
                     });
@@ -115,6 +118,17 @@ Category: ${clean(category)}
             }
         });
 
+        return;
+    }
+
+    // View saved registrations in browser at /registrations
+    if (req.method === "GET" && req.url === "/registrations") {
+        fs.readFile(DATA_FILE, "utf8", (err, content) => {
+            res.writeHead(200, {
+                "Content-Type": "text/plain; charset=utf-8"
+            });
+            res.end(err ? "No registrations saved yet." : content);
+        });
         return;
     }
 
